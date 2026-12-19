@@ -2,8 +2,16 @@
   "format": 1,
   "launcher": {
     "name": "Hanzoh Games Launcher",
-    "page": "https://hanzoh-games.itch.io/",
-    "history": []
+    "page": "https://hanzoh-games.itch.io/hanzoh-games-launcher",
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-20",
+        "text": [
+          "・初めて公開しました。"
+        ]
+      }
+    ]
   },
   "apps": {
     "filtersmith": {
