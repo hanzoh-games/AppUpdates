@@ -173,6 +173,15 @@
       "page": "https://hanzoh-games.itch.io/mouseover-detail-viewer",
       "history": [
         {
+          "version": "1.5.2",
+          "date": "2026-12-25",
+          "text": [
+            "【修正した不具合】",
+            "・POE2 の一部のスキルの説明に「|」などの記号が表示される不具合を修正しました。",
+            "・POE2 の一部のスキル名と説明に「<<support_context_attack>>」及び「<<support_context_spell>>」が表示される不具合を修正しました。日本語画面では「アタック」及び「スペル」、英語画面では「Attack」及び「Spell」と表示されるようになりました。"
+          ]
+        },
+        {
           "version": "1.5.1",
           "date": "2026-12-22",
           "text": [
