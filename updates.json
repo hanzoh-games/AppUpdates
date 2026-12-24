@@ -5,6 +5,18 @@
     "page": "https://hanzoh-games.itch.io/hanzoh-games-launcher",
     "history": [
       {
+        "version": "1.1.0",
+        "date": "2026-12-24",
+        "text": [
+          "・この Version から有料アプリとなりました。初めて起動する時に、ライセンスキーの入力が必要です。",
+          "・無料の Version 1.0.0 は、そのまま引き続きご利用頂けます。",
+          "・ブラウザで開く、無料の web版もあります。",
+          "  https://hanzoh-games.itch.io/hanzoh-games-launcher-web",
+          "・最初から並んでいるアプリとサイトに、公式サイト(PoE1・PoE2)と Imgur を追加しました。",
+          "・フォルダを追加した時に、フォルダ名のピリオド以降の部分が欠ける問題を修正しました。"
+        ]
+      },
+      {
         "version": "1.0.0",
         "date": "2026-12-20",
         "text": [
