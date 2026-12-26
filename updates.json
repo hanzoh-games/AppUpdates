@@ -5,6 +5,13 @@
     "page": "https://hanzoh-games.itch.io/hanzoh-games-launcher",
     "history": [
       {
+        "version": "1.1.1",
+        "date": "2026-12-26",
+        "text": [
+          "・Imgur アイコンの下に「貼り付け方」のリンクを追加しました。押すと、PoE1 フォーラムや PoE2 コミュニティに画像を貼り付ける手順を説明したページが開きます。"
+        ]
+      },
+      {
         "version": "1.1.0",
         "date": "2026-12-24",
         "text": [
